@@ -54,15 +54,6 @@ quarto render index.qmd
 
 O comando gerará o arquivo `index.html` reproduzindo integralmente todas as tabelas, medidas estatísticas e figuras apresentadas.
 
-## Publicação via GitHub Pages
-
-O arquivo `index.html` na raiz do repositório está configurado com `embed-resources: true`, permitindo publicação direta pelo GitHub Pages:
-
-1. Acesse **Settings → Pages** no repositório público do GitHub.
-2. Em **Build and deployment**, selecione **Source: Deploy from a branch**.
-3. Escolha a branch `main` e a pasta `/ (root)`, e salve.
-4. Após alguns instantes, o relatório estará acessível publicamente em `https://<seu-usuario>.github.io/<nome-do-repositorio>/`.
-
 ## Fonte dos Dados
 
 Cortez, P., & Silva, A. (2008). *Student Performance* [Dataset]. UCI Machine Learning Repository. Disponível em: <https://archive.ics.uci.edu/dataset/320/student+performance>.
