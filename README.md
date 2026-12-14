@@ -22,10 +22,11 @@ Todas as análises têm natureza estritamente **descritiva e exploratória** (se
 
 ```text
 .
-├── index.qmd          # Arquivo-fonte Quarto com textos e códigos em R
+├── scripts_analise.R  # Script R autocontido com todos os cálculos, tabelas e gráficos
+├── index.qmd          # Arquivo-fonte Quarto descritivo (carrega scripts_analise.R sem exibir código)
 ├── index.html         # Relatório final renderizado (autocontido) para GitHub Pages
 ├── student-por.csv    # Conjunto de dados original (UCI Machine Learning Repository)
-├── styles.css         # Folha de estilos auxiliar para a apresentação HTML
+├── styles.css         # Folha de estilos editorial para a apresentação HTML
 ├── .gitignore         # Arquivos temporários ignorados pelo Git
 └── README.md          # Documentação do repositório
 ```
@@ -39,7 +40,13 @@ Todas as análises têm natureza estritamente **descritiva e exploratória** (se
 install.packages(c("dplyr", "tidyr", "ggplot2", "scales", "knitr", "rmarkdown"))
 ```
 
-3. No diretório do projeto, renderize o relatório em HTML:
+3. Para executar e validar o script analítico de ponta a ponta em sessão limpa do R:
+
+```bash
+Rscript --vanilla scripts_analise.R
+```
+
+4. Para recompilar o relatório descritivo em HTML:
 
 ```bash
 quarto render index.qmd
